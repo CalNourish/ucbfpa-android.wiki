@@ -1,3 +1,4 @@
 Welcome to the ucbfpa-android wiki!
 
-## How to update the app for test users based on the testing framework
+## Updating the App
+How to update the app for test users based on the testing framework
