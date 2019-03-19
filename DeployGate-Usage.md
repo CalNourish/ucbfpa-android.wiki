@@ -1,0 +1,1 @@
+In order to upload new changes to **DeployGate testers**, click the `gradle` tab in the top right area of **Android Studio** and then run the `uploadDeployGateDebug`, which should notify users of the update. 
