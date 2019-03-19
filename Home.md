@@ -11,7 +11,8 @@ How to update the app for test users based on the testing framework
 ### How to update **TestFairy testers**
 1. Pull changes into the `test-fairy` branch
 2. `git checkout test-fairy`
-3. Click the **TF** upload button on the top of **Android Studio**. Looks like this:
+3. Click the **TF** upload button on the top of **Android Studio**. You may be prompted to enter the API key which can be found under the **settings -> SDK App Token** in the TestFairy account. The button looks like this:
 
 ![](http://docs.testfairy.com/img/android/android-studio-plugin/testfairy-deploy-icon.png)
+
 
